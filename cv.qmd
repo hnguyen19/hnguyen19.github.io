@@ -1,0 +1,55 @@
+---
+title: "Professional sketch"
+---
+
+This page offers a brief overview of my academic training, research and teaching experience, publications, awards, and service. For more details, please see [my full CV](files/cv.pdf).
+
+## Work experience
+
+- May 2025 – present: Assistant Professor, McGill University, Sainte-Anne-de-Bellevue, Quebec, Canada
+- September 2024 – May 2025: Postdoctoral Associate, Rodale Institute, Kutztown, Pennsylvania, USA
+- September 2022 – September 2024: Postdoctoral Associate, Cornell University, Ithaca, New York, USA
+- August 2014 – August 2022: Graduate Student Research Assistant, Iowa State University, Ames, Iowa, USA (Major professor: Dr. Matt Liebman)
+
+## Education
+
+- Ph.D. in Sustainable Agriculture, Iowa State University, 2022
+- M.S. in Sustainable Agriculture, Iowa State University, 2016
+- B.S. in Crop Science, Vietnam National University of Agriculture, 2012
+
+
+## Teaching
+
+- PLNT 430 – Pesticides in Agriculture, McGill University, 2027 · [Overview](https://coursecatalogue.mcgill.ca/courses/plnt-430/)
+- PLNT 434 – Weed Biology and Control, McGill University, 2027 · [Overview](https://coursecatalogue.mcgill.ca/courses/plnt-434/)
+- PLNT 430 – Pesticides in Agriculture, co-instructor, McGill University, 2026 · [Overview](https://coursecatalogue.mcgill.ca/courses/plnt-430/)
+- PLSCS 3150/5150 – Weed Biology & Management, guest lecturer, Cornell University, 2023
+
+## Select publications
+
+- Do, H., **Nguyen, H. T. X.**, Whitney, C., et al. (2026). Agroforestry adaptation by farm households in northwestern Vietnam: resource needs and implications for practice and policy. *Agronomy for Sustainable Development*, 46, 41. <https://doi.org/10.1007/s13593-026-01117-7>
+- Do, H., Whitney, C., Storm, H., **Nguyen, H. T. X.**, La, N., & Luedeling, E. (2025). Market and incentives strongly drive agroforestry adoption: insights from ethnic minority smallholders in Son La, Vietnam. *Agroforestry Systems*. <https://doi.org/10.1007/s10457-025-01199-4>
+- **Nguyen, H. T. X.**, & Liebman, M. (2022). Impact of cropping system diversification on vegetative and reproductive characteristics of waterhemp (*Amaranthus tuberculatus*). *Frontiers in Agronomy*. <https://doi.org/10.3389/fagro.2022.811359>
+- **Nguyen, H. T. X.**, & Liebman, M. (2022). Weed community composition in simple and more diverse cropping systems. *Frontiers in Agronomy*. <https://doi.org/10.3389/fagro.2022.848548>
+
+[Full publication](https://scholar.google.com/citations?user=r0uk78EAAAAJ&hl=en)
+
+## Select awards and honors
+
+- Vietnam Education Foundation Fellowship (awarded to the top 40 of 500+ Vietnamese STEM applicants to study at U.S. institutions), 2014–2016
+- Gary and Ann Holck Scholarship in Sustainable Agriculture, Iowa State University, 2020
+- First Place, Ph.D. Poster Competition, Iowa State University Sustainable Agriculture Research Symposium, 2017
+
+## Service and leadership
+
+- Reviewer: Agronomy Journal; Agrosystems, Geosciences & Environment; Crop Protection; Frontiers in Agronomy; Frontiers in Plant Science; Phytoprotection; Plant and Soil; Renewable Agriculture and Food Systems; Scientific Reports; Weed Science  
+- Associate Editor: Agronomy, Weed Science  
+- Guest Editor: AgriEngineering  
+- Committee member: McGill Faculty of Agricultural and Environmental Sciences (Academic Standing; Diversity, Equity and Inclusion); McGill Department of Plant Science (Greenhouse); Centre SÈVE – Recherche en Sciences du Végétal (Diversity, Equity and Inclusion); Canadian Weed Science Society (Biology of Canadian Weeds)
+
+<!--
+::: {.fr-section}
+## CV (français)
+
+:::
+-->
