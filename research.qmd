@@ -1,0 +1,73 @@
+---
+title: "Research"
+---
+
+My program focuses on Integrated Weed Management solutions that reduce external inputs while balancing the ecosystem services of agricultural systems. My research plan aligns with the priorities of the Agriculture and Agri-Food Canada, Agriculture Funding Consortium (AFC), Natural Sciences and Engineering Research Council of Canada, and the Sustainable Canadian Agricultural Partnership (Sustainable CAP). The Agricultural Climate Solutions by the Canadian Government and the Canada-Quebec Agreement on the Implementation of the Sustainable CAP, and the Canada Foundation for Innovation also present viable opportunities. I would also seek funding from agricultural industry collaboration as such initiatives enrich my research with practical insights, bridging academic findings with real-world agricultural applications and challenges. The five themes below interdependently contribute to the current agenda.
+
+::: {.research-thread}
+### Integrated weed management & herbicide resistance
+Herbicide resistance keeps spreading while the discovery of new herbicide modes of action is increasingly difficult. Yet most integrated weed management still leans on a few tactics, and rarely proves it can cut herbicide use without cutting yield. This program tests genuinely diversified systems across conventional, low-input, and organic cropping, managing the weed community and its resistance profile rather than chasing one species at a time. In my doctoral work a diversified four-year rotation cut total herbicide active ingredient by 80% while raising yield, and the goal now is to establish where that result holds, and where it breaks, under Quebec conditions.
+
+**Key references**
+
+- MacLaren C. et al. (2020). An ecological future for weed science to sustain crop production and the environment. A review. <https://doi.org/10.1007/s13593-020-00631-6>
+- Weisberger D. et al. (2019). Does diversifying crop rotations suppress weeds? A meta-analysis. <https://doi.org/10.1371/journal.pone.0219847>
+:::
+
+::: {.research-thread}
+### Climate change, weed community dynamics & agroecological resilience
+Climate change is reshaping weed communities now, but most evidence comes from controlled-chamber CO2 studies and broad range maps, not long-term field data at the northern latitudes where cropping is expanding. This program tracks how warming and shifting rainfall reorganize weed communities in Quebec and eastern Canadian systems, and asks when those communities erode resilience and when they can be steered to support it. Reading the shifts early, before they lock in, is what lets growers adapt management instead of reacting to each new dominant weed.
+
+**Key references**
+
+- Peters K. et al. (2014). Impact of climate change on weeds in agriculture: a review. <https://doi.org/10.1007/s13593-014-0245-2>
+- Bopp M.-C. et al. (2024). Climate and management changes over 40 years drove more stress-tolerant and less ruderal weed communities in vineyards. <https://doi.org/10.1002/ecm.1631>
+:::
+
+::: {.research-thread}
+### Ethnobotany of weeds
+Traditional knowledge treats many weeds as food, medicine, and material, but that knowledge is disappearing between generations and is rarely tested for the bioactive compounds behind it. This program documents those uses and screens promising species for functional value, including compounds with potential in pest biocontrol and human health. Turning weeds from pure liability into a documented, tested resource matters most now, while the knowledge still exists to guide the search.
+
+**Key references**
+
+- Ma W. et al. (2025). Traditional utilization of weeds and ethnic ecological wisdom in Longsheng terraces. <https://doi.org/10.1186/s13002-025-00832-x>
+- Ceccanti C. et al. (2018). Mediterranean wild edible plants: weeds or "new functional crops"? <https://doi.org/10.3390/molecules23092299>
+:::
+
+::: {.research-thread}
+### Socio-economic aspects & multi-stakeholder participatory research
+Ecologically sound weed management has been proven in trials for decades, yet adoption stays low. The binding constraint is economic and social, not agronomic, and most research still studies the individual farmer rather than the network of advisers, suppliers, and markets that shapes decisions. This program works with those stakeholders to co-design weed management that fits real farm economics, and studies why uneven access to programs leaves some growers behind. The aim is management growers actually adopt, not practices that only work on a research plot.
+
+**Key references**
+
+- Liebman M. et al. (2016). Ecologically sustainable weed management: how do we get from proof-of-concept to adoption? <https://doi.org/10.1002/15-0995>
+- Weisberger D. A. et al. (2024). Chemical, ecological, other? Identifying weed management typologies within industrialized cropping systems in Georgia (U.S.). <https://doi.org/10.1007/s10460-023-10530-7>
+:::
+
+::: {.research-thread}
+### Science communication & policy
+Pesticide and land-use policy is being decided now, but evidence rarely reaches those decisions on its own. Publishing more of it is not enough when the debate is shaped by trusted advisers, competing interests, and uneven access to credible information. This program treats communication as part of the research, working with advisers, growers, and policymakers to make evidence usable, and testing what actually reaches decisions rather than assuming it does. Because these decisions set the rules the other four themes work within, building those channels now is what gives science a constructive seat at the table.
+
+**Key references**
+
+- Hofmann B. et al. (2022). Barriers to evidence use for sustainability: insights from pesticide policy and practice. <https://doi.org/10.1007/s13280-022-01790-4>
+- Choi S. et al. (2023). Scientists' deficit perception of the public impedes their behavioral intentions to correct misinformation. <https://doi.org/10.1371/journal.pone.0287870>
+:::
+
+## Collaborate
+
+I am actively looking to collaborate with researchers, industry partners, producers, and community members on weed ecology, sustainable cropping systems, and agroecology, in Quebec, Canada, and internationally. I am happy to co-develop proposals, share field sites and data, join trial networks, or bring an ecological vegetation management angle to a project from a different discipline. If you are a crop producer or an industry partner, I am especially interested in the questions that arise from your day-to-day experience.
+
+I collaborate best with those who are enthusiastic about delivering both practical and theoretical values. I bring rigorous experimental design, hands-on field expertise for agroecological studies, and a genuine interest in the social and economic reasons that scientifically proven practices are or are not adopted. I value clear communication, shared credit, and respect among collaborators and for the local and traditional knowledge that farming communities hold.
+
+::: {.callout-note appearance="simple"}
+**Contact:** [huong.nguyen3@mcgill.ca](mailto:huong.nguyen3@mcgill.ca)
+:::
+
+
+<!--
+::: {.fr-section}
+## Recherche (français)
+
+:::
+-->
