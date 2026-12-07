@@ -1,0 +1,46 @@
+---
+title: ""
+page-layout: article
+title-block-banner: false
+---
+
+::: {style="display:flex; gap:2rem; align-items:center; flex-wrap:wrap; margin-bottom:1.5rem;"}
+![](images/profile.png){style="width:140px; height:140px; border-radius:50%; object-fit:cover;"}
+
+::: {}
+# Weed Biology & Integrated Weed Management Lab
+McGill University, Macdonald Campus · Sainte-Anne-de-Bellevue, Quebec, Canada
+
+Dr. Huong Nguyen, Assistant Professor
+:::
+:::
+Hello. I'm Huong Nguyen, an agroecologist who cares deeply about food justice. 
+
+I earned my Ph.D. in Sustainable Agriculture at Iowa State University with Dr. Matt Liebman, where my dissertation examined how cropping system diversification affects weed communities and I developed a matrix model on the popilation dynamics of common waterhemp (*Amaranthus tuberculatus*). 
+
+Common waterhemp is a highly successful weed in croplands with several competitive characteristics: high fecundity, high relative growth rate, robust herbicide resistance profile, and diverse morphological features. During my graduate studies at Iowa State University, I conducted my experiment in a field that hosts a multidisciplinary effort of how different disciplines converge to offer sustainable agriculture solutions. My fieldwork trips with my major professor were integrative: Besides weed identification and experiment design, we discussed weeds' roles in ecosystems and how common field insect species, such as ground beetle and cricket, can contribute to weed control. Such a comprehensive perspective deeply resonated with my familiar ideas about weeds, where most plants considered weeds in the West can serve at least two purposes in Vietnam and fostered a sense of belonging and acknowledgment. My graduate work focused on weed community and population dynamics in a conventional two-year corn and soybean rotation versus more diversified systems spanning three to four years. The more diverse systems strategically expanded the conventional corn-soybean rotation to include cool-season crops such as oats, red clover, and alfalfa and integrated with conscientious uses of herbicides and cultural methods. This innovative approach reduced at least 33% of the total herbicide active ingredient amount used annually. The reduction of herbicide active ingredients could be increased with higher system complexity. Despite this decrease in herbicide reliance, the more diverse systems effectively managed a range of challenging weed species, including common waterhemp, common lambsquarter, ragweed, and thistles. Notably, crop yields and profitability in the more diverse systems remained comparable to those achieved in conventionally managed systems, demonstrating weed control effectiveness and crop production reliability. In addition to diminishing the dependency on chemical herbicides, the more diverse systems enhanced soil fertility with locally available manure while significantly reducing water and air pollution.
+
+Before joining McGill, I held postdoctoral positions at Cornell University, focusing on cover crops in organic systems, and at the Rodale Institute, working on organic, perennial cropping systems. Growing up in Vietnam also shapes how I see weeds: weeds in Vietnam are widely used as animal feedstock, homeopathic remedies, and in traditional beauty products; as opposed to how they are managed conventionally in regions where they are seen as the objects to be removed. Weeds in my program are feedback providers to redesign cropping systems instead of nuissance to be removed at all cost.
+
+[CV →](cv.qmd) · [Publications →](publications.qmd)
+
+My research program studies how cropping system diversity, climate change, and community knowledge shape weed management, with the ultimate goals of reducing reliance on strong selection pressures while regenerating environmental health through sustainable agricultural practices. My group has five research themes and I am actively looking for collaborators and mentees to pursue them with me.  
+
+- **Integrated weed management & herbicide resistance** 
+- **Climate change, weed community dynamics & agroecological resilience**
+- **Ethnobotany of weeds** 
+- **Socio-economic aspects & multi-stakeholder participatory research**
+- **Science communication & policy**
+
+[Full research agenda →](research.qmd)
+
+## Contact
+
+Email: [huong.nguyen3@mcgill.ca](mailto:huong.nguyen3@mcgill.ca) · [Google Scholar](https://scholar.google.com/citations?user=r0uk78EAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-5806-1178) · [ResearchGate](https://www.researchgate.net/profile/Huong-Nguyen-245) · [GitHub](https://github.com/hnguyen19) · [LinkedIn](https://www.linkedin.com/in/huongtxn)
+
+<!--
+::: {.fr-section}
+## À propos (français)
+
+:::
+-->
