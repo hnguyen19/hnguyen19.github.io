@@ -18,7 +18,7 @@ Can diversified rotations and precision application reduce herbicide use without
 
 <!-- Graduate researcher: [Full Name](their-chosen-profile-link) (PhD) -->
 
-A funded graduate position on this project is open, see [Join the Lab](join-the-lab.qmd) for details.
+A funded graduate position (MSc or PhD) on this project is open, see [Join the Lab](join-the-lab.qmd) for details.
 :::
 
 ::: {.pathway-card}
@@ -41,7 +41,7 @@ Coordinated by IRDA and led by [Dr. Élise Smedbol](https://irda.qc.ca/fr/equipe
 
 <!-- Graduate researcher: [Full Name](their-chosen-profile-link) (level).  -->
 
-A funded MSc position is open, see [Join the Lab](join-the-lab.qmd) for details.
+A funded MSc position is open, see [Join the Lab](join-the-lab.qmd) for details. 
 :::
 <!--
 ::: {.fr-section}
