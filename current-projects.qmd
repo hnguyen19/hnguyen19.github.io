@@ -8,13 +8,13 @@ Projects are tagged by stage:
 
 - <span class="status-tag status-open">Recruiting</span>: funded, defined position(s) available.
 - <span class="status-tag status-closed">In progress</span>: underway, team in place with opportunities to expand the scope.
-- <span class="status-tag status-solo">Getting started</span>: early stage, just me so far.
+- <span class="status-tag status-solo">Getting started</span>: early stage, just me and my collaborators so far.
 
 ::: {.pathway-card}
 <span class="status-tag status-closed">In progress</span>
 
 ### Precision weed management in corn-soybean systems with winter cover crops, April 2026 - March 2029
-Can diversified rotations and precision application reduce herbicide use without penalizing yield? This multi-year field trial at McGill's Macdonald campus compares corn-soybean rotations with and without a winter cover crop, under broadcast or targeted herbicide application guided by automated field surveillance. I lead the agronomic work, assessing how rotation diversification and precision application interact to shape weed suppression, crop performance, and economic returns, with [Professor Yoosefzadeh-Najafabadi](https://www.plant.uoguelph.ca/myoosefz) at Guelph. The crop-weed segmentation and interaction model, and the automated surveillance and precision-application tools, are developed with [Professor Shangpeng Sun's group](https://shangpenglab.github.io/#/) and [Professor François Grondin's group](https://francoisgrondin.com/en/index.html). This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
+Can diversified rotations and precision application reduce herbicide use without penalizing yield? This multi-year field trial at McGill's Macdonald campus compares corn-soybean rotations with and without a winter cover crop, under broadcast or targeted herbicide application guided by automated field surveillance. I lead the agronomic work, assessing how rotation diversification and precision application interact to shape weed suppression, crop performance, and economic returns, with [Professor Yoosefzadeh-Najafabadi](https://www.plant.uoguelph.ca/myoosefz) at the University of Guelph. The crop-weed segmentation and interaction model, and the automated surveillance and precision-application tools, are developed with [Professor Shangpeng Sun's group](https://shangpenglab.github.io/#/) and [Professor François Grondin's group](https://francoisgrondin.com/en/index.html). This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
 
 <!-- Graduate researcher: [Full Name](their-chosen-profile-link) (PhD) -->
 
@@ -28,12 +28,15 @@ A funded graduate position (MSc or PhD) on this project is open, see [Join the L
 Living mulch shows promise for weed management in vegetable production, but the best strategies remain uncertain under Quebec conditions. This field experiment at McGill's Macdonald campus tests how mowing a living cover affects the weed community, as an alternative to the plastic mulch and frequent tillage that organic vegetable systems usually rely on. Weed and cover-crop performance are tracked across the season, soil sampling clarifies the mechanisms behind weed suppression, and broccoli yield measures the practical tradeoffs. <!--[PLACEHOLDER: collaborators] --> This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
 
 Graduate researcher: Xilei Fu  <!--(profile link) (MSc) -->
+Undergraduate researcher: Timmy Cao 
 
 :::
 
 
+<!-- Glyphosate project hidden for now: delete the content-hidden wrapper and its closing :::: to show it -->
+:::: {.content-hidden}
 ::: {.pathway-card}
-<span class="status-tag status-open">Recruiting</span>
+<span class="status-tag status-solo">Getting started</span>
 
 ### Concertation et mobilisation autour de la réduction des applications de glyphosate en grande culture: création d'un réseau multirégion d'essais à la ferme sur la pulvérisation de précision, April 2026 - March 2029  
 (in English: Reducing glyphosate in field crops: a multi-region on-farm precision-spraying trial network)
@@ -41,8 +44,11 @@ Coordinated by IRDA and led by [Dr. Élise Smedbol](https://irda.qc.ca/fr/equipe
 
 <!-- Graduate researcher: [Full Name](their-chosen-profile-link) (level).  -->
 
-A funded MSc position is open, see [Join the Lab](join-the-lab.qmd) for details. 
+Positions on this project have not been posted yet. Check back here, or on [Join the Lab](join-the-lab.qmd), for updates.
+
+<!--A funded MSc position is open, see [Join the Lab](join-the-lab.qmd) for details. -->
 :::
+::::
 <!--
 ::: {.fr-section}
 ## Projets en cours (français)
@@ -73,15 +79,17 @@ Les paillis vivants sont prometteurs pour la gestion des mauvaises herbes en pro
 Étudiant·e aux cycles supérieurs : Xilei Fu [À DÉCOMMENTER : (lien vers son profil) (M. Sc.)]
 :::
 
+:::: {.content-hidden}
 ::: {.pathway-card}
-<span class="status-tag status-closed">Recrutement</span>
+<span class="status-tag status-solo">En démarrage</span>
 
 ### Concertation et mobilisation autour de la réduction des applications de glyphosate en grande culture : création d'un réseau multirégion d'essais à la ferme sur la pulvérisation de précision, avril 2026 à mars 2029
 Coordonné par l'IRDA et dirigé par la [Dre Élise Smedbol](https://irda.qc.ca/fr/equipes/r-et-d/elise-smedbol-page-equipe/), ce projet met en place un réseau régional d'essais à la ferme afin de vérifier si la pulvérisation de précision permet de réduire l'usage du glyphosate en grandes cultures conventionnelles sans perte de rendement. Un essai randomisé à grande échelle comparant la pulvérisation en pleine surface (pratique courante) et la pulvérisation localisée sera mené dans trois régions du Québec pour évaluer l'efficacité du désherbage et le rendement des cultures, en parallèle d'une analyse technico-économique. Le projet comprend aussi un volet de concertation sectorielle, de démonstration à la ferme et de transfert de connaissances, avec des partenaires dont le [CÉROM](https://cerom.qc.ca), le [MAPAQ](https://www.mapaq.gouv.qc.ca), le [CRAAQ](https://www.craaq.qc.ca) et le [CECPA](https://www.cecpa.qc.ca). [À COMPLÉTER : mon rôle] Ce projet s'inscrit dans l'axe Gestion intégrée des mauvaises herbes et résistance aux herbicides de la page [Recherche](research.qmd).
 
 [À DÉCOMMENTER : Étudiant·e aux cycles supérieurs : [Nom complet](lien-vers-son-profil) (niveau)]
 
-Un poste financé aux cycles supérieurs est ouvert; voir [Se joindre au labo](join-the-lab.qmd) pour les détails.
+Les postes liés à ce projet ne sont pas encore affichés. Revenez consulter cette page, ou [Se joindre au labo](join-the-lab.qmd), pour les mises à jour.
 :::
+::::
 :::
 -->
