@@ -16,7 +16,7 @@ Herbicide resistance keeps spreading while the discovery of new herbicide modes 
 
 ::: {.research-thread}
 ### Climate change, weed community dynamics & agroecological resilience
-Climate change is reshaping weed communities now, but most evidence comes from controlled-chamber CO2 studies and broad range maps, not long-term field data at the northern latitudes where cropping is expanding. This program tracks how warming and shifting rainfall reorganize weed communities in Quebec and eastern Canadian systems, and asks when those communities erode resilience and when they can be steered to support it. Reading the shifts early, before they lock in, is what lets growers adapt management instead of reacting to each new dominant weed.
+Climate change is reshaping agricultural weed communities. Controlled-environment CO2 and elevated temperature experiments have clarified the underlying physiological mechanisms, and distribution models have projected how species ranges may shift. This theme will build on that foundation through long-term field observation in Quebec and eastern Canadian cropping systems. It documents how warming and shifting precipitation reorganize weed communities, and examines when those shifts weaken agroecological resilience and when they might instead be managed to support it. Characterizing these changes early, while management options remain open, may help growers adapt proactively rather than respond to each newly dominant species.
 
 **Key references**
 

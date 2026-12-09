@@ -1,0 +1,123 @@
+/*-- color palette --*/
+
+$primary:   #3b6d11;  
+$body-color: #2c2c2a;
+$body-bg:    #ffffff;
+$link-color: $primary;
+
+
+$rose-dark: #6e3f49;
+$rose:      #b98492;
+$rose-light: #f3e6e9;
+
+$font-family-sans-serif: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+$navbar-bg: #f1efe8;
+$footer-bg: #f1efe8;
+
+$headings-color: $rose-dark;
+
+/*-- scss:rules --*/
+
+.navbar-logo {
+  border-radius: 50%;
+}
+
+// Page title 
+#title-block-header .title {
+  color: $rose-dark;
+}
+
+.pub-takeaway {
+  border-left: 3px solid $rose;
+  background: $rose-light;
+  color: $rose-dark;
+  border-radius: 0;
+  padding: 0.6rem 1rem;
+  margin: 0.5rem 0 1rem;
+  font-size: 15px;
+  font-style: italic;
+}
+
+.pathway-card {
+  border: 1px solid #e0ded4;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  height: 100%;
+}
+
+.pathway-card h3 {
+  margin-top: 0;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin: 1rem 0 2rem;
+}
+
+.member-card {
+  border: 1px solid #e0ded4;
+  border-radius: 12px;
+  padding: 1.1rem 1.4rem;
+}
+
+.member-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.15rem;
+}
+
+.member-role {
+  display: inline-block;
+  color: #5f5e5a;
+  font-size: 0.9em;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.research-thread {
+  border-left: 3px solid $primary;
+  padding-left: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.needs-tag {
+  background: #faeeda;
+  color: #633806;
+  border-radius: 4px;
+  padding: 0.1rem 0.4rem;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.fr-section {
+  border-top: 1px solid #e0ded4;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+}
+
+
+.status-tag {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.8em;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.status-open {
+  background: #e7f0dc;
+  color: #2d5310;
+}
+
+.status-closed {
+  background: $rose-light;
+  color: $rose-dark;
+}
+
+.status-solo {
+  background: $navbar-bg;
+  color: #5f5e5a;
+}

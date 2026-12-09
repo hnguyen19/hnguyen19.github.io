@@ -1,0 +1,35 @@
+name: Publish Quarto site to GitHub Pages
+
+# This workflow only runs on the quarto-rebuild branch for now, so it never
+# touches the live Jekyll site on master. Once the new site is reviewed and
+# ready to go live, change the "branches" list below to your default branch
+# (e.g. master) and, separately, point GitHub Pages (repo Settings > Pages)
+# at the gh-pages branch this workflow publishes to.
+
+on:
+  push:
+    branches: [quarto-rebuild]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render site
+        run: quarto render
+
+      - name: Publish to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          publish_branch: gh-pages

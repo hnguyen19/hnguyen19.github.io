@@ -1,0 +1,38 @@
+---
+title: "News"
+description-meta: "News from the Weed Biology and Integrated Weed Management Lab, McGill University, Quebec."
+---
+
+News from our lab.
+
+## 2026
+
+### November
+
+Weed science master's student Xilei Fu presented a poster at the Canadian Society of Plant Biologists (CSPB-SCBV) Eastern Regional Meeting in Trois-Rivières, Quebec.
+
+### October
+
+Undergraduate weed science researcher Timmy Cao was invited to present at Open House.
+
+### September
+
+Undergraduate weed science researcher Timmy Cao presented at the annual Undergraduate Student Research Award (USRA) conference.
+
+### August
+
+Xilei Fu joined the lab as a master's student and received the Casper W. Owen Fellowship in 2026. His [research](current-projects.qmd) is on living mulch for integrated weed management in broccoli production.
+
+### May
+
+Timmy Cao joined the lab as a summer research assistant with a Rudi Dallenbach Undergraduate Student Research Award from McGill's Faculty of Agricultural and Environmental Sciences. Timmy worked on living mulch management for [weed suppression in broccoli production](current-projects.qmd).
+
+### March
+
+Huong Nguyen attended the Sustainable Livestock Management in Canada Workshop in Sainte-Anne-de-Bellevue, Quebec.
+
+## 2025
+
+### November
+
+Huong Nguyen attended the 79th Annual Meeting of the Canadian Weed Science Society / Société canadienne de malherbologie (CWSS-SCM) in Gatineau, Quebec. The meeting theme centred on biosurveillance, biodiversity and biocontrol.

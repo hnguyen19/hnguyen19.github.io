@@ -1,0 +1,60 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!news.qmd"
+    # News is hidden for now. To publish it: delete the "!news.qmd" line above
+    # and uncomment the News item in the navbar.
+    - "!markdown_generator/readme.md"
+
+website:
+  title: "Weed Biology & Integrated Weed Management Lab"
+  site-url: "https://hnguyen19.github.io"
+  description: "Research program of Dr. Huong Nguyen at McGill University"
+  favicon: images/profile.png
+  page-navigation: true
+  navbar:
+    logo: images/profile.png
+    left:
+      - href: index.qmd
+        text: Home
+      - href: cv.qmd
+        text: "Professional sketch" 
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: current-projects.qmd
+        text: "Current Projects"
+      - href: team.qmd
+        text: Team
+      - href: join-the-lab.qmd
+        text: "Join the Lab"
+      - href: talks.qmd
+        text: Talks
+      # - href: news.qmd
+      #   text: News
+    right:
+      - icon: envelope
+        href: mailto:huong.nguyen3@mcgill.ca
+        aria-label: Email
+      - icon: github
+        href: https://github.com/hnguyen19
+        aria-label: GitHub
+  page-footer:
+    left: "© <span id=\"footer-year\">2026</span> Weed Biology & Integrated Weed Management Lab, McGill University"
+    right: "Built with [Quarto](https://quarto.org) and Claude by Anthropic"
+    background: light
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    page-layout: article
+    grid:
+      body-width: 900px
+    link-external-newwindow: true
+    include-after-body:
+      text: |
+        <script>document.getElementById("footer-year").textContent = new Date().getFullYear();</script>
