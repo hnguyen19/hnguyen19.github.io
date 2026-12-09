@@ -1,0 +1,42 @@
+---
+title: "Team"
+---
+
+## Principal investigator
+
+::: {.pathway-card}
+### Dr. Huong Nguyen
+Assistant Professor
+
+[huong.nguyen3@mcgill.ca](mailto:huong.nguyen3@mcgill.ca)
+:::
+
+## Doctorate
+
+::: {.pathway-card}
+
+:::
+
+## Masters
+
+::: {.pathway-card}
+### Xilei Fu
+2026 - present   
+Living mulch for weed management in broccoli
+
+Xilei received the [Casper W. Owen Fellowship](https://www.mcgill.ca/internalawards/faculty/agricultural-and-environmental-sciences/plant-science) in 2026.
+:::
+
+## Honours 
+
+::: {.pathway-card}
+### Timmy Cao
+2026 - present   
+Living mulch for weed management in broccoli
+
+Timmy received a [Rudi Dallenbach Undergraduate Student Research Award by Faculty of Agricultural and Environmental Sciences](https://www.mcgill.ca/macdonald/research/undergraduate-research) in 2026.
+:::
+
+## Thesis and dissertation committee
+
+- Arindam Sikdar, PhD (2025 - present), Bioresource Engineering. Automatic plant pathogen detection. Supervisor: [Professor Shangpeng Sun](https://shangpenglab.github.io/#/).
