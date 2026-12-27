@@ -54,7 +54,7 @@ I welcome honors thesis and applied (non-thesis) master's students working on re
 
 ## Financial aid    
 
-I encourage prospective mentees to explore the scholarships and fellowships listed by McGill at <https://www.mcgill.ca/studentaid/>. If you identify a financial aid program and are interested in working with me, please reach out as early as possible, ideally 6–12 months before the application deadline, so we can discuss project details and prepare a strong application together. For timely preparation, please also consult the Department of Plant Science's graduate application deadlines at <https://www.mcgill.ca/plant/graduate>. Below are some examples of internal and external funding sources.
+I encourage prospective mentees to explore the scholarships and fellowships listed by McGill at <https://www.mcgill.ca/gps/funding>. If you identify a financial aid program and are interested in working with me, please reach out as early as possible, ideally 6–12 months before the application deadline, so we can discuss project details and prepare a strong application together. For timely preparation, please also consult the Department of Plant Science's graduate application deadlines at <https://www.mcgill.ca/plant/graduate>. Below are some examples of internal and external funding sources.
 
 - **Canada–ASEAN Scholarships and Educational Exchanges for Development** — undergraduate and graduate, short-term. [Details](https://www.educanada.ca/scholarships-bourses/can/institutions/asean-anase.aspx?lang=eng)
 - **Canada Graduate Research Scholarship – Master’s program** - master's, 12 months. [Details](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-masters-program)
@@ -62,7 +62,9 @@ I encourage prospective mentees to explore the scholarships and fellowships list
 - **Canada Postdoctoral Research Award program** - post-doctoral, 24 months. [Details](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program)
 - **Emerging Leaders in the Americas Program** — undergraduate and graduate, short-term. [Details](https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng)
 - **Fonds de recherche du Québec – Nature et technologies** - graduate (6 semesters) and doctoral (12 semesters). [Details](https://frq.gouv.qc.ca/en/complete-program-directory/?sector=nature-et-technologies-en&research-status=student)
+- **Higher Education Commission (HEC) Pakistan Overseas Scholarships, Phase III** — doctoral, for Pakistani applicants. [Details](https://www.hec.gov.pk/english/scholarshipsgrants/OSSPhase-III/Pages/default.aspx)
 - **L'Oréal Canada For Women in Science Young Talents fellowships** - postdoctoral. [Details](https://www.forwomeninscience.com/authority/canada---national-program)
+- **UGC-McGill PhD Fellowships** — doctoral, for Bangladeshi applicants who currently teach at a public university in Bangladesh. [Details](https://www.mcgill.ca/gps/funding/intl/international/students?fbclid=IwY2xjawT5lzZwZG9mAWV4dG4DYWVtAjEwAGJyaWQRMWlCSWloVlZyQmg4NWFRYWtzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeaYyRabG9Mb5BxtJO22lwsGk8DjTOhek85NntFwqObL_5Fein-cXWP1Aaepk_aem_K1EGdNTc5SFQssfPZ2_LOQ)
 - **Mitacs Globalink Research Award** — undergraduate, graduate, and postdoctoral, short-term. [Details](https://www.mitacs.ca/our-programs/globalink-research-award/)
 - **Mitacs Globalink Research Internship** — undergraduate, or combined undergraduate–master's, short-term. [Details](https://www.mitacs.ca/our-programs/globalink-research-internship-students/)
 - **Organization of American States Academic Scholarships** — undergraduate and graduate, 2 years maximum. [Details](https://www.oas.org/en/scholarships/default.asp)
