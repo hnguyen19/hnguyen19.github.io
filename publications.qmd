@@ -1,6 +1,5 @@
 ---
 title: "Publications"
-description-meta: "Publications by Dr. Huong Nguyen on weed ecology, cropping system diversification, and agroforestry adoption."
 ---
 
 
@@ -75,10 +74,3 @@ Takeaway: Weed seedbank diversity was coincident with enhanced agroecosystem sus
 Using long-term field data from Iowa, USA, we evaluated the hypothesis that weed seedbank diversity can serve as an indicator of agroecosystem sustainability. There was no direct cause-and-effect relationship between greater weed seedbank diversity and improved agroecosystem sustainability across agronomic, economic, and environmental dimensions; rather, all of these responses were driven in parallel by cropping system diversification. Weed seedbank diversity may nonetheless be a useful agroecosystem sustainability indicator.
 
 Paper: <https://doi.org/10.1111/wre.12466>
-
-<!--
-::: {.fr-section}
-## Publications (français)
-
-:::
--->
