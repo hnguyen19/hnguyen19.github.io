@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+description-meta: "Publications by Dr. Huong Nguyen on weed ecology, cropping system diversification, and agroforestry adoption."
 ---
 
 
@@ -44,10 +45,10 @@ Code: <https://github.com/hnguyen19/Weed-community> · Paper: <https://doi.org/1
 Published in *Frontiers in Agronomy*, 2022
 
 ::: {.pub-takeaway}
-Takeaway: Oat and alfalfa substantially suppressed waterhemp without the need of herbicide. The fecundity and aboveground biomass of waterhemp follow a log-linear relationship.  
+Takeaway: Oat and alfalfa substantially suppressed waterhemp without the need for herbicide. The fecundity and aboveground biomass of waterhemp follow a log-linear relationship.  
 :::
 
-We modeled the relationship between the aboveground mass and fecundity of waterhemp under the presence of four crop species within three crop rotation systems: a 2-year sequence of corn and soybean; a 3-year sequence of corn, soybean, and oat intercropped with red clover; and a 4-year sequence of corn, soybean, oat intercropped with alfalfa, and alfalfa. Rotation system and crop phase within rotation system had significant effects on all response variables. Mature waterhemp plants were larger, and therefore, of higher fecundity in corn and soybean than in oat and alfalfa; oat and alfalfa were planted earlier and successfully competed for resources against waterhemp despite the absence of herbicide or interrow cultivation. Frequent hay cuts in alfalfa served as physical weed control, substantially suppressed waterhemp and other weeds.  Waterhemp populations under competition stress were female-biased. 
+We modeled the relationship between the aboveground mass and fecundity of waterhemp under the presence of four crop species within three crop rotation systems: a 2-year sequence of corn and soybean; a 3-year sequence of corn, soybean, and oat intercropped with red clover; and a 4-year sequence of corn, soybean, oat intercropped with alfalfa, and alfalfa. Rotation system and crop phase within rotation system had significant effects on all response variables. Mature waterhemp plants were larger, and therefore of higher fecundity, in corn and soybean than in oat and alfalfa; oat and alfalfa were planted earlier and successfully competed for resources against waterhemp despite the absence of herbicide or interrow cultivation. Frequent hay cuts in alfalfa served as physical weed control and substantially suppressed waterhemp and other weeds. Waterhemp populations under competition stress were female-biased. 
 
 Code: <https://github.com/hnguyen19/AMATA-fecundity> · Paper: <https://doi.org/10.3389/fagro.2022.811359>
 
