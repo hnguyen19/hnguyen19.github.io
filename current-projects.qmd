@@ -44,7 +44,7 @@ Undergraduate summer researcher: Timmy Cao
 *Concertation et mobilisation autour de la réduction des applications de glyphosate en grande culture: création d'un réseau multirégion d'essais à la ferme sur la pulvérisation de précision*
 Coordinated by the [Institut de recherche et de développement en agroenvironnement (IRDA)](https://irda.qc.ca) and led by [Dr. Élise Smedbol](https://irda.qc.ca/fr/equipes/r-et-d/elise-smedbol-page-equipe/), this project establishes a regional network of on-farm trials to test whether precision spraying can reduce glyphosate use in conventional field crops without a yield penalty. A large-scale randomized trial compares broadcast application (current practice) with targeted spraying across three regions of Québec, evaluating weed-control efficacy and crop yield alongside a techno-economic analysis based on the framework of the [Centre d'études sur les coûts de production en agriculture (CECPA)](https://www.cecpa.qc.ca). The trials are complemented by sector consultation, on-farm demonstration, and knowledge transfer, with partners including the [Centre de recherche sur les grains (CÉROM)](https://cerom.qc.ca) and the [Centre de référence en agriculture et agroalimentaire du Québec (CRAAQ)](https://www.craaq.qc.ca). <!--[PLACEHOLDER: my covered region] --> This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
 
-Funder: [Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec (MAPAQ)](https://www.mapaq.gouv.qc.ca)
+Funder: [Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec (MAPAQ)](https://www.mapaq.gouv.qc.ca) Prime-Vert
 
 <!-- Graduate researcher: [Full Name](profile-link) (level).  -->
 
