@@ -1,6 +1,5 @@
 ---
 title: "News"
-description-meta: "News from the Weed Biology and Integrated Weed Management Lab, McGill University, Quebec."
 ---
 
 News from our lab.
