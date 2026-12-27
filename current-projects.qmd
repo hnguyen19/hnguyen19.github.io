@@ -2,8 +2,6 @@
 title: "Current Projects"
 ---
 
-<!--** La version française suit** -->
-
 Projects are tagged by stage:
 
 - <span class="status-tag status-open">Recruiting</span>: funded, defined position(s) available.
@@ -14,12 +12,10 @@ Projects are tagged by stage:
 <span class="status-tag status-closed">In progress</span> <span class="status-tag status-open">Recruiting</span>
 
 ### Precision weed management in corn-soybean systems with winter cover crops, April 2026 - March 2029
-This multi-year field trial at McGill's Macdonald campus compares corn-soybean rotations with and without a winter cover crop under broadcast or targeted herbicide application guided by automated field surveillance. I lead the agronomic component, which quantifies how winter cover crop and precision application interact to influence weed suppression, crop performance, and economic returns, in collaboration with [Professor Yoosefzadeh-Najafabadi](https://www.plant.uoguelph.ca/myoosefz) at the University of Guelph. The crop-weed segmentation and interaction model, together with the automated surveillance and precision-application tools, are developed with [Professor Shangpeng Sun's group](https://shangpenglab.github.io/#/) and [Professor François Grondin's group](https://francoisgrondin.com/en/index.html). This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
+This multi-year field trial at McGill's Macdonald Campus compares corn-soybean rotations with and without a winter cover crop under broadcast or targeted herbicide application guided by automated field surveillance. I lead the agronomic component, which quantifies how the winter cover crop and precision application interact to influence weed suppression, crop performance, and economic returns, in collaboration with [Professor Yoosefzadeh-Najafabadi](https://www.plant.uoguelph.ca/myoosefz) at the University of Guelph. The crop-weed segmentation and interaction model, together with the automated surveillance and precision-application tools, are developed with [Professor Shangpeng Sun's group](https://shangpenglab.github.io/#/) and [Professor François Grondin's group](https://francoisgrondin.com/en/index.html). This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
 
 Funder: NOVA program, offered jointly by the [Fonds de recherche du Québec (FRQ)](https://frq.gouv.qc.ca) and the [Natural Sciences and Engineering Research Council of Canada (NSERC)](https://nserc-crsng.canada.ca); and [IVADO](https://ivado.ca) (Institut de valorisation des données)
 
-
-<!-- Graduate researcher: [Full Name](profile-link) (PhD) -->
 
 A funded MSc position (2 years, preferred start May 2027) on this project is open. A PhD is possible if additional funding is secured. Interested candidates should apply directly to the [McGill Department of Plant Science graduate program](https://www.mcgill.ca/plant/graduate) and list Dr. Huong Nguyen as a potential supervisor. See the [call for applications (PDF)](files/calls/2027-corn-soybean-CC.pdf).
 :::
@@ -27,10 +23,10 @@ A funded MSc position (2 years, preferred start May 2027) on this project is ope
 ::: {.pathway-card}
 <span class="status-tag status-closed">In progress</span>
 
-### Living Mulch for Weed Management in Broccoli, April 2026 - March 2028
-Living mulch shows promise for weed management in vegetable production, but fast-growing species may compete with crops. This field experiment at McGill's Macdonald campus tests how mowing intensity of living cover crops affects the weed community, as an alternative to the plastic mulch and frequent tillage on which organic vegetable systems commonly rely. Weed and cover crop performance are monitored throughout the season, and broccoli yield is quantified for the agronomic trade-offs. [Dr. Maxime Lefebvre and his team](https://irda.qc.ca/fr/equipes/r-et-d/maxime-lefebvre-page-equipe/) provide entomology expertise. *Additional collaboration to be updated*. This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
+### Living mulch for weed management in broccoli, April 2026 - March 2028
+Living mulch shows promise for weed management in vegetable production, but fast-growing species may compete with crops. This field experiment at McGill's Macdonald Campus tests how mowing intensity of living cover crops affects the weed community, as an alternative to the plastic mulch and frequent tillage on which organic vegetable systems commonly rely. Weed and cover crop performance are monitored throughout the season, and broccoli yield is quantified for the agronomic trade-offs. [Dr. Maxime Lefebvre and his team](https://irda.qc.ca/fr/equipes/r-et-d/maxime-lefebvre-page-equipe/) provide entomology expertise. *Additional collaboration to be updated*. This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
 
-Funder: McGill start-up grant
+Funder: McGill start-up grant  
 Graduate researcher: Xilei Fu <!--(profile link) (MSc) -->  
 Undergraduate summer researcher: Timmy Cao 
 
@@ -41,14 +37,12 @@ Undergraduate summer researcher: Timmy Cao
 <span class="status-tag status-closed">In progress</span> <span class="status-tag status-open">Recruiting</span>
 
 ### Reducing glyphosate in field crops: a multi-region on-farm precision-spraying trial network, April 2026 - March 2029  
-*Concertation et mobilisation autour de la réduction des applications de glyphosate en grande culture: création d'un réseau multirégion d'essais à la ferme sur la pulvérisation de précision*
+*Concertation et mobilisation autour de la réduction des applications de glyphosate en grande culture: création d'un réseau multirégion d'essais à la ferme sur la pulvérisation de précision*  
 Coordinated by the [Institut de recherche et de développement en agroenvironnement (IRDA)](https://irda.qc.ca) and led by [Dr. Élise Smedbol](https://irda.qc.ca/fr/equipes/r-et-d/elise-smedbol-page-equipe/), this project establishes a regional network of on-farm trials to test whether precision spraying can reduce glyphosate use in conventional field crops without a yield penalty. A large-scale randomized trial compares broadcast application (current practice) with targeted spraying across three regions of Québec, evaluating weed-control efficacy and crop yield alongside a techno-economic analysis based on the framework of the [Centre d'études sur les coûts de production en agriculture (CECPA)](https://www.cecpa.qc.ca). The trials are complemented by sector consultation, on-farm demonstration, and knowledge transfer, with partners including the [Centre de recherche sur les grains (CÉROM)](https://cerom.qc.ca) and the [Centre de référence en agriculture et agroalimentaire du Québec (CRAAQ)](https://www.craaq.qc.ca). <!--[PLACEHOLDER: my covered region] --> This project is under the Integrated Weed Management & Herbicide Resistance theme on the [Research](research.qmd) page.
 
-Funder: [Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec (MAPAQ)](https://www.mapaq.gouv.qc.ca) Prime-Vert
+Funder: [Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec (MAPAQ)](https://www.mapaq.gouv.qc.ca) Prime Vert
 
-<!-- Graduate researcher: [Full Name](profile-link) (level).  -->
-
-A funded Master's (MSc) student position on this project is open. Applications are pre-screened by the project team. To express interest, please fill out [this form](https://forms.cloud.microsoft/r/y5pfSHVezC). Shortlisted candidates will be invited to apply to McGill. See the [call for applications (PDF)](files/calls/2027-on-farm-target-herbicide-msc-16Dec2026.pdf).
+A funded MSc student position on this project is open. Applications are pre-screened by the project team. To express interest, please fill out [this form](https://forms.cloud.microsoft/r/y5pfSHVezC). Shortlisted candidates will be invited to apply to McGill. See the [call for applications (PDF)](files/calls/2027-on-farm-target-herbicide-msc-16Dec2026.pdf).
 :::
 <!--
 ::: {.fr-section}
@@ -72,7 +66,7 @@ Financement : programme NOVA, offert conjointement par le [Fonds de recherche du
 
 [À DÉCOMMENTER : Étudiant·e aux cycles supérieurs : [Nom complet](lien-vers-son-profil) (Ph. D.)]
 
-Un poste financé à la maîtrise (M. Sc.), d'une durée de 2 ans avec début souhaité en mai 2027, est ouvert dans ce projet. Un doctorat est possible si du financement additionnel est obtenu. Les personnes intéressées doivent postuler directement au [programme d'études supérieures du Département des sciences végétales de McGill](https://www.mcgill.ca/plant/graduate) et indiquez la Dre Huong Nguyen comme directrice de recherche potentielle. Voir l'[appel de candidatures (PDF bilingue)](files/calls/2027-corn-soybean-CC.pdf).
+Un poste financé à la maîtrise (M. Sc.), d'une durée de 2 ans avec début souhaité en mai 2027, est ouvert dans ce projet. Un doctorat est possible si du financement additionnel est obtenu. Les personnes intéressées doivent postuler directement au [programme d'études supérieures du Département des sciences végétales de McGill](https://www.mcgill.ca/plant/graduate) et indiquer la Dre Huong Nguyen comme directrice de recherche potentielle. Voir l'[appel de candidatures (PDF bilingue)](files/calls/2027-corn-soybean-CC.pdf).
 :::
 
 ::: {.pathway-card}
