@@ -1,0 +1,41 @@
+---
+title: "Highly Qualified Personnel (HQP)"
+---
+
+## Doctorate
+
+::: {.pathway-card}
+
+:::
+
+## Masters'
+
+::: {.pathway-card}
+### Xilei Fu
+2026 - present   
+Living mulch for weed management in broccoli
+
+Xilei received the [Casper W. Owen Fellowship](https://www.mcgill.ca/internalawards/faculty/agricultural-and-environmental-sciences/plant-science) in 2026.
+
+**Research outputs**
+
+- Fu, X., Cao, T., & Nguyen, H. T. X. (2026). Living-mulch mowing after transplanting increased broccoli harvest and reduced intrarow weed biomass versus pre-transplant mowing alone [Poster]. Canadian Society of Plant Biologists (CSPB) Eastern Regional Meeting. Trois-Rivières, Québec, Canada.
+:::
+
+## Honours 
+
+::: {.pathway-card}
+### Timmy Cao
+2026 - present   
+Living mulch for weed management in broccoli
+
+Timmy received a [Rudi Dallenbach Undergraduate Student Research Award by the Faculty of Agricultural and Environmental Sciences](https://www.mcgill.ca/macdonald/research/undergraduate-research) in 2026.
+
+**Research outputs**
+
+- Cao, T., & Nguyen, H. T. X. (2026). Living mulch management in broccoli with preliminary biomass and field observations [Poster]. Presented at the McGill University Open House, Macdonald Campus (invited), and the Faculty of Agricultural and Environmental Sciences Undergraduate Student Research Award (USRA) conference, Sainte-Anne-de-Bellevue, Canada.
+:::
+
+## Co-supervision
+
+- Arindam Sikdar, PhD (2025 - present), Bioresource Engineering. Automatic plant pathogen detection. Co-supervised with [Professor Shangpeng Sun](https://shangpenglab.github.io/#/).
