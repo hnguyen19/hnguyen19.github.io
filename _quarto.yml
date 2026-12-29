@@ -18,6 +18,7 @@ website:
   navbar:
     logo: images/profile.png
     logo-alt: "Lab home page"
+    collapse-below: xl
     left:
       - href: index.qmd
         text: Home
