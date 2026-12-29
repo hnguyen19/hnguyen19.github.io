@@ -39,6 +39,11 @@ $headings-color: $rose-dark;
   font-style: italic;
 }
 
+// Latin names stand out as upright text inside the italic takeaway
+.pub-takeaway em {
+  font-style: normal;
+}
+
 .pathway-card {
   border: 1px solid #e0ded4;
   border-radius: 12px;
@@ -48,32 +53,6 @@ $headings-color: $rose-dark;
 
 .pathway-card h3 {
   margin-top: 0;
-}
-
-.member-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 1.25rem;
-  margin: 1rem 0 2rem;
-}
-
-.member-card {
-  border: 1px solid #e0ded4;
-  border-radius: 12px;
-  padding: 1.1rem 1.4rem;
-}
-
-.member-card h3 {
-  margin-top: 0;
-  margin-bottom: 0.15rem;
-}
-
-.member-role {
-  display: inline-block;
-  color: #5f5e5a;
-  font-size: 0.9em;
-  font-weight: 600;
-  margin-bottom: 0.6rem;
 }
 
 .research-thread {
