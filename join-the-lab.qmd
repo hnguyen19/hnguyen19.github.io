@@ -32,7 +32,7 @@ Total estimated funding: CA$46,000. Additional funding to be confirmed.
 Funder: NOVA program ([FRQ](https://frq.gouv.qc.ca)-[NSERC](https://nserc-crsng.canada.ca)) and [IVADO](https://ivado.ca)  
 Duration: 2 years with a preferred start date in May 2027  
 Full call for applications: [PDF](files/calls/2027-corn-soybean-CC.pdf)  
-Interested candidates should submit a complete application to [McGill Department of Plant Science graduate program](https://www.mcgill.ca/plant/graduate) and list Dr. Huong Nguyen as a potential supervisor.
+Interested candidates should submit a complete application package to [McGill Department of Plant Science graduate program](https://www.mcgill.ca/plant/graduate) and list Dr. Huong Nguyen as a potential supervisor.
 :::
 
 ::: {.callout-note appearance="simple"}
@@ -61,7 +61,7 @@ I encourage prospective mentees to explore the scholarships and fellowships list
 - **Canada Graduate Research Scholarship – Doctoral program**: doctoral, 4 years. [Details](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program)
 - **Canada Postdoctoral Research Award program**: postdoctoral, 24 months. [Details](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program)
 - **Emerging Leaders in the Americas Program**: undergraduate and graduate, short-term. [Details](https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng)
-- **Fonds de recherche du Québec – Nature et technologies**: graduate (6 semesters) and doctoral (12 semesters). [Details](https://frq.gouv.qc.ca/en/complete-program-directory/?sector=nature-et-technologies-en&research-status=student)
+- **Fonds de recherche du Québec – Nature et technologies**: master's (6 semesters) and doctoral (12 semesters). [Details](https://frq.gouv.qc.ca/en/complete-program-directory/?sector=nature-et-technologies-en&research-status=student)
 - **Higher Education Commission (HEC) Pakistan Overseas Scholarships, Phase III**: doctoral, for Pakistani applicants. [Details](https://www.hec.gov.pk/english/scholarshipsgrants/OSSPhase-III/Pages/default.aspx)
 - **L'Oréal Canada For Women in Science Young Talents fellowships**: postdoctoral. [Details](https://www.forwomeninscience.com/authority/canada---national-program)
 - **UGC-McGill PhD Fellowships**: doctoral, for Bangladeshi applicants who currently teach at a public university in Bangladesh. [Details](https://www.mcgill.ca/gps/funding/intl/international/students)
